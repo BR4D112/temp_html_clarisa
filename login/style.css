@@ -1,0 +1,225 @@
+.login,
+.login * {
+  box-sizing: border-box;
+}
+.login {
+  background: #ffffff;
+  height: 1080px;
+  position: relative;
+  overflow: hidden;
+}
+.logo-clarisa {
+  width: 766px;
+  height: 365px;
+  position: absolute;
+  left: 39px;
+  top: 303px;
+}
+.sistema-de-puntos-y-referidos-de-clarisa-cloud {
+  height: auto;
+  position: absolute;
+  left: 34px;
+  top: 266px;
+  overflow: visible;
+}
+.image-1 {
+  width: 500px;
+  height: 238px;
+  position: absolute;
+  left: 133px;
+  top: 0px;
+  overflow: visible;
+  object-fit: cover;
+  aspect-ratio: 500/238;
+}
+.vector-2 {
+  width: 1257.48px;
+  height: 623.22px;
+  position: absolute;
+  left: 1332.51px;
+  top: -354px;
+  transform: translate(-395.59px, 354px);
+  overflow: visible;
+}
+.vector-3 {
+  width: 1197.12px;
+  height: 593.31px;
+  position: absolute;
+  left: 1765.38px;
+  top: 1353.04px;
+  transform: translate(-1061.6px, -623.52px);
+  overflow: visible;
+}
+.rectangle-2 {
+  background: #d1fddb;
+  border-radius: 70px 10px 70px 23px;
+  width: 946px;
+  height: 489px;
+  position: absolute;
+  left: 922px;
+  top: 295px;
+  box-shadow: 10px 10px 10px -6px rgba(37, 37, 37, 0.53);
+}
+.sign-in-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: center;
+  position: absolute;
+  left: 1018px;
+  top: 336px;
+}
+.frame-261 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 690px;
+  height: 408px;
+  position: relative;
+}
+.frame-228 {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.ingresa-y-gestiona-tus-referidos-con-nosotros {
+  color: #212529;
+  text-align: center;
+  font-family: "WorkSans-Medium", sans-serif;
+  font-size: 30px;
+  line-height: 20px;
+  font-weight: 500;
+  position: relative;
+}
+.input {
+  background: #ffffff;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 630px;
+  height: 50px;
+  position: relative;
+}
+.label {
+  color: #030c28;
+  text-align: left;
+  font-family: "WorkSans-Medium", sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 500;
+  position: relative;
+}
+.buttons {
+  background: #3091cb;
+  border-radius: 4px;
+  padding: 20px 32px 20px 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 440px;
+  position: relative;
+  box-shadow: var(
+    --ondark-button-enabled-box-shadow,
+    0px 4px 8px -2px rgba(3, 12, 40, 1),
+    0px 4px 16px 0px rgba(35, 221, 237, 0.16)
+  );
+  overflow: hidden;
+}
+.label2 {
+  color: var(--gray-00, #ffffff);
+  text-align: left;
+  font-family: "WorkSans-SemiBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  position: relative;
+}
+.frame-227 {
+  display: flex;
+  flex-direction: row;
+  gap: 13px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.a-n-no-creaste-tu-cuenta {
+  color: var(--gray-900, #001246);
+  text-align: center;
+  font-family: "WorkSans-Medium", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  position: relative;
+}
+.link {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.link2 {
+  flex-shrink: 0;
+  width: 47px;
+  height: 24px;
+  position: relative;
+}
+.log-in {
+  color: var(--gray-900, #001246);
+  text-align: left;
+  font-family: "WorkSans-SemiBold", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  text-decoration: underline;
+  position: absolute;
+  right: -153.19%;
+  left: 0%;
+  width: 253.19%;
+  bottom: 0%;
+  top: 0%;
+  height: 100%;
+}
+.frame-273 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 61.48px;
+  top: 683.1px;
+}
+.sistema-de-puntos-y-referidos-de-clarisa-cloud2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: relative;
+  width: 698.6px;
+}
